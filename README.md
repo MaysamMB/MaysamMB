@@ -1,12 +1,14 @@
 # Hi, I'm Maysam 👋
 
-**Flutter & Frontend Developer** from Palestine 🇵🇸 · Computer Science student at Hebron University
+<a href="https://github.com/MaysamMB"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=500&size=22&pause=1200&color=7C3AED&vCenter=true&width=520&lines=Flutter+%26+Frontend+Developer;Building+mobile+and+web+apps;Making+apps+smarter+with+AI" alt="Flutter & Frontend Developer. Building mobile and web apps. Making apps smarter with AI." /></a>
+
+From Palestine · Computer Science student at Hebron University
 
 I turn ideas into mobile and web apps, and lately I've been making them smarter with AI.
 
-- 💼 Flutter Developer Intern at **Co.Te.De Technologies**
-- 🏆 3rd place at **Educathon 2026** with my team's project, Bousla
-- 🌱 Getting deeper into Firebase, Riverpod and AI-powered apps
+- Flutter Developer Intern at **Co.Te.De Technologies**
+- 3rd place at **Educathon 2026** with my team's project, Bousla
+- Getting deeper into Firebase, Riverpod and AI-powered apps
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="36" alt="Flutter" title="Flutter" />&nbsp;
@@ -20,7 +22,7 @@ I turn ideas into mobile and web apps, and lately I've been making them smarter 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git" />
 </p>
 
-## 🧭 Featured: [Bousla](https://github.com/MaysamMB/Bousla)
+## Featured: [Bousla](https://github.com/MaysamMB/Bousla)
 
 Grades tell a teacher *who* is struggling. Bousla shows *which concept* is missing. Students join from their phones, answer in Arabic or English, and get feedback made just for them.
 
@@ -34,13 +36,13 @@ Grades tell a teacher *who* is struggling. Bousla shows *which concept* is missi
 
 <sub>Team project · competition prototype · 549 tests passing on 28 Nov 2026</sub>
 
-## 🛠️ More things I've built
+## More things I've built
 
-- 🤖 **[Dalil](https://github.com/MaysamMB/IEEE-RAG-Hackathon)**: an Arabic AI assistant that answers students' academic questions from university documents
-- ✅ **[To-Do App](https://github.com/MaysamMB/to_do_app)**: a Flutter and Riverpod task manager that runs on the web
-- 📅 **[Student Schedule](https://github.com/MaysamMB/Student-Schedule-App)**: a React Native class schedule with dark mode
-- 🧴 **[SkinAura](https://github.com/MaysamMB/SkinAura-WebSite-Project)**: a skincare store website with a PHP and MySQL back end
+- **[Dalil](https://github.com/MaysamMB/IEEE-RAG-Hackathon)**: an Arabic AI assistant that answers students' academic questions from university documents
+- **[To-Do App](https://github.com/MaysamMB/to_do_app)**: a Flutter and Riverpod task manager that runs on the web
+- **[Student Schedule](https://github.com/MaysamMB/Student-Schedule-App)**: a React Native class schedule with dark mode
+- **[SkinAura](https://github.com/MaysamMB/SkinAura-WebSite-Project)**: a skincare store website with a PHP and MySQL back end
 
-## 📫 Say hi
+## Say hi
 
 [LinkedIn](https://www.linkedin.com/in/maysam-baradiya-589757347/) · [Email](mailto:maysammbaradeah@gmail.com) · [Codeforces](https://codeforces.com/profile/maysamMB)
