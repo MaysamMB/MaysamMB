@@ -32,7 +32,7 @@ Grades tell a teacher *who* is struggling. Bousla shows *which concept* is missi
 
 ## More things I've built
 
-- **[Dalil](https://github.com/MaysamMB/IEEE-RAG-Hackathon)**: an Arabic AI assistant that answers students' academic questions from university documents
+- **[Dalil](https://github.com/MaysamMB/IEEE-RAG-Hackathon)**: a team project, an Arabic AI assistant that answers students' academic questions from university documents. I was the technical lead and RAG engineer.
 - **[To-Do App](https://github.com/MaysamMB/to_do_app)**: a Flutter and Riverpod task manager that runs on the web
 - **[Student Schedule](https://github.com/MaysamMB/Student-Schedule-App)**: a React Native class schedule with dark mode
 - **[SkinAura](https://github.com/MaysamMB/SkinAura-WebSite-Project)**: a skincare store website with a PHP and MySQL back end
