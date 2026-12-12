@@ -1,6 +1,6 @@
 # Hi, I'm Maysam 👋
 
-<a href="https://github.com/MaysamMB"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=500&size=22&pause=1200&color=7C3AED&vCenter=true&width=520&lines=Flutter+%26+Frontend+Developer;Building+mobile+and+web+apps;Making+apps+smarter+with+AI" alt="Flutter & Frontend Developer. Building mobile and web apps. Making apps smarter with AI." /></a>
+<img src="assets/title.svg" alt="Flutter &amp; Frontend Developer" />
 
 From Palestine · Computer Science student at Hebron University
 
@@ -27,12 +27,6 @@ I turn ideas into mobile and web apps, and lately I've been making them smarter 
 Grades tell a teacher *who* is struggling. Bousla shows *which concept* is missing. Students join from their phones, answer in Arabic or English, and get feedback made just for them.
 
 **My part:** I led the backend, security and deployment: Firebase, the security rules, Google sign-in, and making sure the app still works when the AI is slow or down.
-
-<p>
-  <img src="https://raw.githubusercontent.com/MaysamMB/Bousla/main/docs/student-mobile/pixel-7-en-join.png" width="170" alt="Joining a Bousla session" />
-  <img src="https://raw.githubusercontent.com/MaysamMB/Bousla/main/docs/student-mobile/pixel-7-en-answer.png" width="170" alt="Answering a question in English" />
-  <img src="https://raw.githubusercontent.com/MaysamMB/Bousla/main/docs/student-mobile/pixel-7-ar-answer.png" width="170" alt="Answering a question in Arabic" />
-</p>
 
 <sub>Team project · competition prototype · 549 tests passing on 28 Nov 2026</sub>
 
