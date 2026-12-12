@@ -6,7 +6,7 @@ From Palestine · Computer Science student at Hebron University
 
 I turn ideas into mobile and web apps, and lately I've been making them smarter with AI.
 
-- Flutter Developer Intern at **Co.Te.De Technologies**
+- Flutter Developer Intern at **Co.Te.De Technologies** (July to December 2026)
 - 3rd place at **Educathon 2026** with my team's project, Bousla
 - Getting deeper into Firebase, Riverpod and AI-powered apps
 
