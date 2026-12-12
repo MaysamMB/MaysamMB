@@ -45,4 +45,10 @@ Grades tell a teacher *who* is struggling. Bousla shows *which concept* is missi
 
 ## Say hi
 
-[LinkedIn](https://www.linkedin.com/in/maysam-baradiya-589757347/) · [Email](mailto:maysammbaradeah@gmail.com) · [Codeforces](https://codeforces.com/profile/maysamMB)
+<p>
+  <a href="https://www.linkedin.com/in/maysam-baradiya-589757347/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="20" alt="LinkedIn" /> Maysam Baradiya</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:maysammbaradeah@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="20" alt="Email" /> Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/maysamMB"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="20" alt="Codeforces" /> Codeforces</a>
+</p>
